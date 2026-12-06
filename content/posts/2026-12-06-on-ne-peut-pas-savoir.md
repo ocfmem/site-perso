@@ -9,9 +9,9 @@ tags = ["IA", "Développement", "Souveraineté", "Management"]
 
 Il n'est pas question ici de nier l'apport de l'IA générative. C'est un outil remarquablement confortable et d'une efficacité redoutable. À l'heure même où j'écris ces mots, j'ai moi-même des usines logicielles qui tournent à plein tube.
 
-Pourtant, la polémique qui a visé Anthropic fin novembre jette une ombre sérieuse au tableau. Pas pour les raisons qu'on croit. Elle confirme une conviction qui s'ancre de plus en plus chez moi: tant que les modèles frontières seront gérés exclusivement par des entreprises privées, nous devons nous attendre à des effets de bord inquiétants.
+Pourtant, la polémique qui a visé Anthropic fin novembre jette une ombre sérieuse au tableau. Pas pour les raisons qu'on croit. Elle confirme une conviction qui s'ancre de plus en plus chez moi: tant que les modèles frontières seront gérés exclusivement par des entreprises privées, nous ne profiterons que partiellement de toutes les avancées que pourraient proposer les modèles.
 
-Et qu'on m'épargne l'argument de l'autorégulation: j'ai cru beaucoup plus longtemps au Père Noël qu'à la main invisible des marchés. Un recours collectif accuse déjà Samsung, SK Hynix et Micron d'avoir réduit sciemment leur production de mémoire classique pour en faire flamber le prix. Je suis prêt à parier que ce ne sera pas le dernier procès de ce genre, et que d'autres viendront expliquer a posteriori l'explosion actuelle, et tout à fait opportune, des prix de la RAM et des cartes graphiques.
+Et qu'on m'épargne l'argument de l'autorégulation: j'ai cru beaucoup plus longtemps au Père Noël qu'à la main invisible des marchés. Un recours collectif accuse déjà Samsung, SK Hynix et Micron d'avoir réduit sciemment leur production de mémoire classique pour en faire flamber le prix. Je suis prêt à parier que ce ne sera pas le dernier procès de ce genre, et que d'autres viendront expliquer a posteriori l'explosion actuelle, et tout à fait opportune, des prix de la RAM et des cartes graphiques. Je doute que les géants de l'IA soient plus vertueux.
 
 La vraie question de fond n'est pas la performance à l'instant T. C'est de savoir à quel point nous pouvons avoir confiance en ces outils pour construire quelque chose sur le long terme.
 
