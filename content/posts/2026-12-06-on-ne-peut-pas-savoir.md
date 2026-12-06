@@ -2,7 +2,7 @@
 title = "On ne peut pas savoir."
 description = "Claude sabote-t-il la recherche de ceux qui l'utilisent ? Probablement pas. Mais personne ne peut le prouver, et c'est précisément le problème: tant que les modèles frontières resteront des boîtes noires privées, on ne pourra pas savoir."
 date = 2026-12-06T09:00:00+01:00
-draft = true
+draft = false
 author = "Meddy Menzikoff"
 tags = ["IA", "Développement", "Souveraineté", "Management"]
 +++
