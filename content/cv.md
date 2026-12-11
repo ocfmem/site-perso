@@ -65,7 +65,7 @@ Mon CV ici est présenté dans une version simplifiée. Pour plus de détails, i
 ## Certifications & Formation
 
 ### Certifications
-- AWS Certified AI Practitioner
+- AWS Certified AI Practitioner *(depuis décembre 2026)*
 - AWS Certified Solutions Architect – Associate *(depuis août 2023)*
 - AWS Certified Developer – Associate *(depuis août 2023)*
 - AWS Certified SysOps Administrator – Associate *(depuis août 2023)*

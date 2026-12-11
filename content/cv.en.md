@@ -62,7 +62,7 @@ This resume is presented here in a simplified version. For more details, it is v
 ## Certifications & Training
 
 ### Certifications
-- AWS Certified AI Practitioner
+- AWS Certified AI Practitioner *(since December 2026)*
 - AWS Certified Solutions Architect – Associate *(since August 2023)*
 - AWS Certified Developer – Associate *(since August 2023)*
 - AWS Certified SysOps Administrator – Associate *(since August 2023)*
