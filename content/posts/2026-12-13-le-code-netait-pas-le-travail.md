@@ -57,7 +57,7 @@ Et il y a l'alerte la plus bête de toutes: l'argent. Mon plafond chez un fourni
 
 Une alerte suppose que quelqu'un puisse agir. Relancer une étape sans rejouer les six autres. Couper la planification le temps de comprendre. Retrouver ce que l'étape fautive a reçu ce matin-là.
 
-C'est là qu'une plateforme d'exécution rend service, et c'est en partie pour ça que j'ai construit [HollowHost](/projets/hollowhost/). Chaque exécution y laisse une trace, avec son statut, sa durée, son coût et ses logs. Un échec déclenche un e-mail. Une étape ne tourne jamais deux fois en parallèle, et aucune ne dépasse quinze minutes. Ce sont des garde-fous que je n'ai pas eu à écrire.
+C'est là qu'une plateforme d'exécution rend service. Ce système tourne sur [HollowHost](/projets/hollowhost/), que j'ai construit en partie pour ça. Chaque exécution y laisse une trace, avec son statut, sa durée, son coût et ses logs. Un échec déclenche un e-mail. Une étape ne tourne jamais deux fois en parallèle, et aucune ne dépasse quinze minutes. Ce sont des garde-fous que je n'ai pas eu à écrire.
 
 Mais je préfère être précis sur ce qu'elle ne fait pas. Elle me dit qu'une étape a échoué. Elle ne me dira jamais que les cinq fiches du matin étaient médiocres.
 
@@ -81,7 +81,7 @@ Je ne regrette pas le temps où il fallait trois mois pour écrire ces sept éta
 
 Mais sur ces dix jours, le code n'a jamais été ce qui me retenait. Ce qui m'a retenu, c'est de décider qui contacter, ce qu'une boîte vide doit vouloir dire, à quel moment me réveiller, et ce que le système a le droit d'apprendre sans moi.
 
-À l'heure où j'écris, il tourne encore sur ma machine. La mise en production est prête, et la liste de ce qu'il reste à trancher avant de l'activer ne contient pas une seule ligne de code.
+La veille de la mise en production, j'ai relu la liste de ce qu'il restait à trancher avant d'activer la planification. Elle ne contenait pas une seule ligne de code.
 
 ## Sources
 
@@ -90,4 +90,4 @@ Mais sur ces dix jours, le code n'a jamais été ce qui me retenait. Ce qui m'a 
 - [OpenTelemetry, « Inside the LLM Call: GenAI Observability with OpenTelemetry »](https://opentelemetry.io/blog/2026/genai-observability/) — la forme d'une trace d'agent. Les conventions sont encore en cours de développement.
 - [LangChain, « State of Agent Engineering »](https://www.langchain.com/2026-state-of-agent-engineering) — 1 340 réponses, enquête de fin 2025. Source d'éditeur, échantillon auto-sélectionné.
 - [Datadog, « State of AI Engineering »](https://www.datadoghq.com/state-of-ai-engineering/) — 2026: taux d'erreur des appels aux modèles et recommandation de budgets. Données issues des clients de l'éditeur.
-- [Étude de cas HollowHost](/projets/hollowhost/) — la plateforme sur laquelle ce système sera déployé.
+- [Étude de cas HollowHost](/projets/hollowhost/) — la plateforme sur laquelle ce système tourne.
