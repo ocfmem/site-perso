@@ -2,7 +2,7 @@
 title = "Le code n'était pas le travail."
 description = "Nous avons automatisé la prospection d'une TPE avec un système d'agents. Le code est ce qui a pris le moins de temps. Le travail s'est fait à côté de leur équipe, avant le code, et surtout après: observer, alerter, reprendre la main, évaluer."
 date = 2026-12-13T09:00:00+01:00
-draft = true
+draft = false
 author = "Meddy Menzikoff"
 tags = ["IA", "Développement"]
 +++
