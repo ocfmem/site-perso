@@ -4,6 +4,7 @@ description = "Une extension pour REAPER qui lit ma session, mesure chaque piste
 date = 2026-12-17T10:30:00+01:00
 draft = false
 author = "Meddy Menzikoff"
+ogImage = "/img/prof-de-mixage-ia-reaper-og.jpg"
 tags = ["Qu'est-ce que tu fabriques ?", "IA", "Musique"]
 +++
 
@@ -14,6 +15,8 @@ Alors je me suis fabriqué un prof.
 C'est une fenêtre de chat dans REAPER, reliée à un modèle qui lit l'état réel de mon projet. Je pose une question, il regarde ma session, il m'explique. Il ne touche jamais à mes réglages: c'est moi qui tourne les boutons.
 
 **Le but n'est pas qu'on mixe à ma place. C'est que je comprenne ce que j'entends, pourquoi je l'entends et comment le changer.**
+
+<img src="/img/prof-de-mixage-ia-reaper.webp" alt="Le prof de mixage IA dans REAPER: à gauche les pistes et la table de mixage, à droite la fenêtre de chat où le prof explique les mesures de la caisse claire, avec le spectre du master en dessous" width="2000" height="1467" loading="lazy" decoding="async" style="height:auto">
 
 ## Il regarde par-dessus mon épaule
 

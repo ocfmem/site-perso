@@ -5,6 +5,7 @@ slug = "2026-12-17-what-are-you-building-1-a-mixing-teacher"
 date = 2026-12-17T10:30:00+01:00
 draft = false
 author = "Meddy Menzikoff"
+ogImage = "/img/prof-de-mixage-ia-reaper-og.jpg"
 tags = ["What are you building?", "AI", "Music"]
 +++
 
@@ -15,6 +16,8 @@ So I built myself a teacher.
 It is a chat window inside REAPER, connected to a model that reads the actual state of my project. I ask a question, it looks at my session, it explains. It never touches my settings: I am the one turning the knobs.
 
 **The goal is not to have someone mix for me. It is to understand what I hear, why I hear it and how to change it.**
+
+<img src="/img/prof-de-mixage-ia-reaper.webp" alt="The AI mixing teacher inside REAPER: tracks and mixer on the left, on the right the chat window where the teacher explains the snare measurements, with the master spectrum below" width="2000" height="1467" loading="lazy" decoding="async" style="height:auto">
 
 ## It looks over my shoulder
 
