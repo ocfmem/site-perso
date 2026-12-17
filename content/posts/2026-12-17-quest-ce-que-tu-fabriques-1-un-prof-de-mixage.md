@@ -1,8 +1,8 @@
 +++
 title = "Qu'est-ce que tu fabriques ? #1: un prof de mixage"
 description = "Une extension pour REAPER qui lit ma session, mesure chaque piste et m'explique le mixage et le mastering sans jamais toucher à mes réglages. Premier épisode d'une petite série sur les jouets que je me fabrique."
-date = 2026-12-17T12:00:00+01:00
-draft = true
+date = 2026-12-17T10:30:00+01:00
+draft = false
 author = "Meddy Menzikoff"
 tags = ["Qu'est-ce que tu fabriques ?", "IA", "Musique"]
 +++
